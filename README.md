@@ -1,9 +1,10 @@
 # Part 12: Programming & Algorithms (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় প্রোগ্রামিং লজিক, `Python`, `Lists`, `Loops` এবং `Linear vs Binary Search` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় প্রোগ্রামিং লজিক, `Python`, `Lists`, `Loops`, `Binary Search`, এবং `Functions & Dictionaries` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
 - **Lesson 01:** [রান্নার রেসিপির মতো প্রোগ্রামিং](01-thinking-like-a-computer/lesson-01-programming-like-a-cooking-recipe.md) | [অডিও স্ক্রিপ্ট](01-thinking-like-a-computer/lesson-01-audio-script.txt)
 - **Lesson 02:** [প্রথম Python ক্যালকুলেটর ও গেম](02-python-from-zero/lesson-02-first-python-calculator-and-game.md) | [অডিও স্ক্রিপ্ট](02-python-from-zero/lesson-02-audio-script.txt)
 - **Lesson 03:** [Lists, Loops এবং গোয়েন্দার মতো খোঁজা — Linear বনাম Binary Search](03-data-structures-and-logic/lesson-03-lists-loops-and-searching-like-a-detective.md) | [অডিও স্ক্রিপ্ট](03-data-structures-and-logic/lesson-03-audio-script.txt)
+- **Lesson 04:** [Functions, Dictionaries ও Clean Code](04-functions-and-dictionaries/lesson-04-functions-dictionaries-and-clean-code.md) | [অডিও স্ক্রিপ্ট](04-functions-and-dictionaries/lesson-04-audio-script.txt)
