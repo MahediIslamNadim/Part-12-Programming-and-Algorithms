@@ -1,6 +1,6 @@
 # Part 12: Programming & Algorithms (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় প্রোগ্রামিং লজিক, `Python`, `Lists`, `Loops`, `Binary Search`, `Functions`, `Dictionaries`, `Git & Debugging`, `JSON & SQLite Databases`, এবং `Big-O, Recursion & Sorting` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় প্রোগ্রামিং লজিক, `Python`, `Lists`, `Loops`, `Binary Search`, `Functions`, `Dictionaries`, `Git & Debugging`, `JSON & SQLite Databases`, `Big-O, Recursion & Sorting`, এবং `Trees, Graphs, BFS/DFS & Dijkstra Shortest Path` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -11,3 +11,4 @@
 - **Lesson 05:** [Git, GitHub ও Debugging — কোডের টাইম-মেশিন](05-git-version-control-and-debugging/lesson-05-git-github-version-control-and-debugging.md) | [অডিও স্ক্রিপ্ট](05-git-version-control-and-debugging/lesson-05-audio-script.txt)
 - **Lesson 06:** [JSON, SQLite Database ও Python API](06-apis-json-and-databases/lesson-06-json-sqlite-databases-and-fetching-apis-in-python.md) | [অডিও স্ক্রিপ্ট](06-apis-json-and-databases/lesson-06-audio-script.txt)
 - **Lesson 07:** [Big-O Notation, Recursion ও Sorting Algorithms](07-algorithms-big-o-and-sorting/lesson-07-big-o-notation-recursion-and-sorting-algorithms.md) | [অডিও স্ক্রিপ্ট](07-algorithms-big-o-and-sorting/lesson-07-audio-script.txt)
+- **Lesson 08:** [Trees, Graphs, BFS/DFS এবং Google Maps-এর Dijkstra Shortest Path](08-graphs-trees-and-shortest-paths/lesson-08-trees-graphs-bfs-dfs-and-dijkstras-shortest-path.md) | [অডিও স্ক্রিপ্ট](08-graphs-trees-and-shortest-paths/lesson-08-audio-script.txt)
