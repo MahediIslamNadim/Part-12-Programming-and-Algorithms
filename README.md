@@ -1,6 +1,6 @@
 # Part 12: Programming & Algorithms (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় প্রোগ্রামিং লজিক, `Python`, `Lists`, `Loops`, `Binary Search`, `Functions`, `Dictionaries` এবং `Git, GitHub & Debugging` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় প্রোগ্রামিং লজিক, `Python`, `Lists`, `Loops`, `Binary Search`, `Functions`, `Dictionaries`, `Git & Debugging`, এবং `JSON & SQLite Databases` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -9,3 +9,4 @@
 - **Lesson 03:** [Lists, Loops এবং গোয়েন্দার মতো খোঁজা — Linear বনাম Binary Search](03-data-structures-and-logic/lesson-03-lists-loops-and-searching-like-a-detective.md) | [অডিও স্ক্রিপ্ট](03-data-structures-and-logic/lesson-03-audio-script.txt)
 - **Lesson 04:** [Functions, Dictionaries ও Clean Code](04-functions-and-dictionaries/lesson-04-functions-dictionaries-and-clean-code.md) | [অডিও স্ক্রিপ্ট](04-functions-and-dictionaries/lesson-04-audio-script.txt)
 - **Lesson 05:** [Git, GitHub ও Debugging — কোডের টাইম-মেশিন](05-git-version-control-and-debugging/lesson-05-git-github-version-control-and-debugging.md) | [অডিও স্ক্রিপ্ট](05-git-version-control-and-debugging/lesson-05-audio-script.txt)
+- **Lesson 06:** [JSON, SQLite Database ও Python API](06-apis-json-and-databases/lesson-06-json-sqlite-databases-and-fetching-apis-in-python.md) | [অডিও স্ক্রিপ্ট](06-apis-json-and-databases/lesson-06-audio-script.txt)
