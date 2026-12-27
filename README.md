@@ -1,6 +1,6 @@
 # Part 12: Programming & Algorithms (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় প্রোগ্রামিং লজিক, `Python`, `Lists`, `Loops`, `Binary Search`, `Functions`, `Dictionaries`, `Git & Debugging`, `JSON & SQLite Databases`, `Big-O, Recursion & Sorting`, `Trees, Graphs, BFS/DFS & Dijkstra Shortest Path`, এবং `Dynamic Programming, Memoization, OOP & Automated Unit Testing` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় প্রোগ্রামিং লজিক, `Python`, `Lists`, `Loops`, `Binary Search`, `Functions`, `Dictionaries`, `Git & Debugging`, `JSON & SQLite Databases`, `Big-O, Recursion & Sorting`, `Trees, Graphs, BFS/DFS & Dijkstra Shortest Path`, `Dynamic Programming, Memoization, OOP & Automated Unit Testing`, এবং `Async/Await, Concurrency, Caching & Scalable System Design` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -13,3 +13,4 @@
 - **Lesson 07:** [Big-O Notation, Recursion ও Sorting Algorithms](07-algorithms-big-o-and-sorting/lesson-07-big-o-notation-recursion-and-sorting-algorithms.md) | [অডিও স্ক্রিপ্ট](07-algorithms-big-o-and-sorting/lesson-07-audio-script.txt)
 - **Lesson 08:** [Trees, Graphs, BFS/DFS এবং Google Maps-এর Dijkstra Shortest Path](08-graphs-trees-and-shortest-paths/lesson-08-trees-graphs-bfs-dfs-and-dijkstras-shortest-path.md) | [অডিও স্ক্রিপ্ট](08-graphs-trees-and-shortest-paths/lesson-08-audio-script.txt)
 - **Lesson 09:** [Dynamic Programming, Memoization, OOP ও Automated Unit Testing](09-dynamic-programming-and-testing/lesson-09-dynamic-programming-memoization-oop-and-unit-testing.md) | [অডিও স্ক্রিপ্ট](09-dynamic-programming-and-testing/lesson-09-audio-script.txt)
+- **Lesson 10:** [Async/Await, Concurrency, Caching ও System Design — লাখো ইউজারের জন্য দ্রুত সফটওয়্যার বানানোর বিজ্ঞান](10-concurrency-async-and-system-design/lesson-10-async-concurrency-caching-and-scalable-system-design.md) | [অডিও স্ক্রিপ্ট](10-concurrency-async-and-system-design/lesson-10-audio-script.txt)
